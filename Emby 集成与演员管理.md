@@ -45,7 +45,7 @@ Emby/Jellyfin 中演员缺头像/简介时的批量补全工具：
 | 补全中文名 | 按已有 TMDB ID 补中/英/繁译名 |
 | 补全 LibreDMM 链接 | 补演员信息页链接 |
 | 补全别名 | 来源可选 TMDB / minnano-av / JavDB；默认只补缺别名行，可全量更新 |
-| JavDB 中文名 | JavDB 移动端 API 补中文/繁体名，免 TMDB Key |
+| JavDB 中文名 | JavDB 镜像站补中文/繁体名，免 TMDB Key |
 | minnano 补全 | 补生日/简介，日文自动翻译 |
 | 检查用户库 | 扫描格式/数据异常，安全项一键修复 |
 | 剔除男演员 | 按 TMDB gender 删男优（删前备份「男优备份」sheet） |
