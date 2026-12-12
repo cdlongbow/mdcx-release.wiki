@@ -43,7 +43,7 @@ Emby/Jellyfin 中演员缺头像/简介时的批量补全工具：
 | 按钮 | 用途 |
 |---|---|
 | 补全中文名 | 按已有 TMDB ID 补中/英/繁译名 |
-| 补全 LibreDMM 链接 | 补演员信息页链接 |
+| 补全 LibreDMM ID | 补演员 LibreDMM ID |
 | 补全别名 | 来源可选 TMDB / minnano-av / JavDB；默认只补缺别名行，可全量更新 |
 | JavDB 中文名 | JavDB 镜像站补中文/繁体名，免 TMDB Key |
 | minnano 补全 | 补生日/简介，日文自动翻译 |
