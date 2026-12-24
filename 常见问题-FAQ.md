@@ -171,7 +171,7 @@ JavDB 镜像站搜索 FC2 内容需要登录 Cookie。「软件设置 → 网络
 
 ## 25. NFO 里演员没有 <tmdbid>？
 
-v2.1.2 起「为演员写入 TMDB ID」不再依赖 TMDB API 配置：只要演员数据库（软件设置 → 演员，即 actor_database.xlsx）里该演员（日文原名/中文译名/别名任一）已记录过 TMDB ID，**不配置 TMDB API 也会正常写入 NFO**。仅当这位演员从未被记录过 ID 时才需要联网补查：软件设置 → 网络 → TMDB API Key。查到的 ID 会自动记入演员数据库，之后离线也能直接写出。
+v2.1.2 起「为演员写入 TMDB ID」不再依赖 TMDB API 配置：只要演员数据库（软件设置 → 演员，即 actor_database.xlsx）里该演员（原名/中文译名/别名任一）已记录过 TMDB ID，**不配置 TMDB API 也会正常写入 NFO**。仅当这位演员从未被记录过 ID 时才需要联网补查：软件设置 → 网络 → TMDB API Key。查到的 ID 会自动记入演员数据库，之后离线也能直接写出。
 
 ## 26. 配置文件被改成 GBK 等编码后还能启动吗？
 
